@@ -1,11 +1,8 @@
 ### EPOCH_server_hiveSET
 
-__ Permanent storage of value with given prefix:key
-
+* Permanent storage of value with given prefix:key
 * Uses Hive Call: (101, 111) or (100, 110)
-
 * Input: Key Prefix, Unique Key, Value
-
 * Returns: Nothing
 
 ```

@@ -1,23 +1,20 @@
-# EPOCH_server_hiveSET
-
-Permanent storage of value with given prefix:key
-
+### EPOCH_server_hiveSET
+__Permanent storage of value with given prefix:key
 Uses Hive Call: (101, 111) or (100, 110)
-
 Input: Key Prefix, Unique Key, Value
-
 Returns: Nothing
 
-`// get reference to player and get playerUID to use as unique key`
-`_plyrUID = getPlayerUID _playerObject;`
+```
+// get reference to player and get playerUID to use as unique key`
+_plyrUID = getPlayerUID _playerObject;`
 
-`// Fill your Array with data`
-`_VAL = [damage _playerObject];`
+// Fill your Array with data`
+_VAL = [damage _playerObject];`
 
-`// Save value to database with given prefix:key`
-`["PlayerMYCustomKey", _plyrUID, _VAL] call EPOCH_server_hiveSET;`
-`EPOCH_server_hiveSETEX`
-
+// Save value to database with given prefix:key`
+["PlayerMYCustomKey", _plyrUID, _VAL] call EPOCH_server_hiveSET;`
+EPOCH_server_hiveSETEX`
+```
 Semi-Permanent storage of value with given prefix:key. This command is very useful at preventing long term data bloat in the database and should be used for storing data that does not need to be stored forever.
 
 Uses Hive Call: (101, 121) or (100, 120)

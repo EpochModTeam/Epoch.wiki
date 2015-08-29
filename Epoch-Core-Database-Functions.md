@@ -1,8 +1,12 @@
 ### EPOCH_server_hiveSET
-__Permanent storage of value with given prefix:key
-Uses Hive Call: (101, 111) or (100, 110)
-Input: Key Prefix, Unique Key, Value
-Returns: Nothing
+
+__ Permanent storage of value with given prefix:key
+
+* Uses Hive Call: (101, 111) or (100, 110)
+
+* Input: Key Prefix, Unique Key, Value
+
+* Returns: Nothing
 
 ```
 // get reference to player and get playerUID to use as unique key`

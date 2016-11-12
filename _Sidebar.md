@@ -1,6 +1,6 @@
 # Table of contents
-
-## Reusable Functions
+## [Home](https://github.com/EpochModTeam/Epoch/wiki)
+## [Reusable Functions](https://github.com/EpochModTeam/Epoch/wiki/Reusable-Functions)
 
 ### GUI functions
 * [Generic](https://github.com/EpochModTeam/Epoch/wiki/Reusable-Functions#Generic)

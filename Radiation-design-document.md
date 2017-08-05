@@ -38,9 +38,8 @@ Simply put, naked player will experience full exposure point blank and reduced r
 As mentioned above, hazmat suit is the only one with full radiation protection with a single peace of gear, but provides no other protection and makes user very obvious to other players, easy to spot. Since radioactivity allows for special missions, this could be still a good choice for players to get a nice gear if they craft or buy a hazmat suit. Armour only protects from additive radiation not existing radiation affecting player, meds or other items are used to reduce that.
 
 ## Meds and food:
-* Nanite injection - instant effect since injection reaches bloodstream. Used to speed up decay radioactive deposits in players body at a cost extra temporary radioactivity level (random 20% - 50%). Rads level is then depleted over short amount of time. However, players with high levels of radiation risk of hitting critical levels during this temporary jump and could even die. 
+* Nanite injection - instant effect since injection reaches bloodstream. Used to speed up the decay of radioactive deposits (rays that penetrated or particles inhaled) in players body at a cost extra temporary radioactivity level (random 20% - 50%). Rads level is then depleted over short amount of time. However, players with high levels of radiation risk of hitting critical levels during this temporary jump and could even die. 
 * Nanite pill - same effect as injection, but no extra radioactivity jump and depletion takes much longer (minutes).
-respirators
 * Alcohol - Allows to absorb small radiation levels (additive) at a cost of getting drunk. 
 * Food - some canned foods will apply radiation (from _bGroundRadiation) because of metal casing becoming radioactive over time. Players should prefer cooked food at all times.
 * Suncream (or similar) - similar buff to alcohol, absorbs radiation over long period of time. Allows survival for people without proper gear.

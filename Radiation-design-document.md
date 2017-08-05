@@ -23,12 +23,12 @@ There are few different units of measurements, we will be using two - radioactiv
 ```
 //[_intensity,_distance] call radCalc;
 _particles = _intensity / 2
-_rays = _intensity / 2
+_rays = _intensity / 2 + _bGroundRadiation
 ```
 * Player with respirator: `_intensity = _particles - (90 / _particles * 100) + _rays //90% reduction on particles`
 * Player with gas mask: `_intensity = _rays` //full reduction for particles
 * Player with armour: `_intensity = _particles + (_rays call calcRadiationArmor)// not sure yet, but negative values are returned as 0. Background radiation is mitigated by armour, too.`
-* Naked player: `_intensity = _particles + _rays + _bGroundRadiation`
+* Naked player: `_intensity = _particles + _rays`
 ```
 _radsPerMinute = _intensity / (distance player) //or per second?
 ```

@@ -30,7 +30,7 @@ _rays = _intensity / 2
 * Player with armour: `_intensity = _particles + (_rays call calcRadiationArmor)// not sure yet, but negative values are returned as 0. Background radiation is mitigated by armour, too.`
 * Naked player: `_intensity = _particles + _rays + _bGroundRadiation`
 ```
-_radsPerSecond = _intensity / (distance player)
+_radsPerMinute = _intensity / (distance player) //or per second?
 ```
 Simply put, naked player will experience full exposure point blank and reduced radiation at the safe distance. If player puts on mask, he gets 90% reduction from particles (half the problem), gas mask gives full protection against particles. Then armor values are calculated to help against harmful rays (again half the problem). A hazmat suit will give full protection regardless of headgear or armor. Properly armored user with gas mask will also have full protection (and typical armor values for PVP).
 

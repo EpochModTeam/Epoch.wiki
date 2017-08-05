@@ -27,7 +27,7 @@ _rays = _intensity / 2
 ```
 * Player with respirator: `_intensity = _particles - (90 / _particles * 100) + _rays //90% reduction on particles`
 * Player with gas mask: `_intensity = _rays` //full reduction for particles
-* Player with armour: `_intensity = _particles + (_rays call calcRadiationArmor)// not sure yet, but negative values are returned as 0. Background radiation is mitigated by armour, too.
+* Player with armour: `_intensity = _particles + (_rays call calcRadiationArmor)// not sure yet, but negative values are returned as 0. Background radiation is mitigated by armour, too.`
 * Naked player: `_intensity = _particles + _rays + _bGroundRadiation`
 ```
 _radsPerSecond = _intensity / (distance player)
@@ -35,7 +35,7 @@ _radsPerSecond = _intensity / (distance player)
 Simply put, naked player will experience full exposure point blank and reduced radiation at the safe distance. If player puts on mask, he gets 90% reduction from particles (half the problem), gas mask gives full protection against particles. Then armor values are calculated to help against harmful rays (again half the problem). A hazmat suit will give full protection regardless of headgear or armor. Properly armored user with gas mask will also have full protection (and typical armor values for PVP).
 
 ## Armor:
-As mentioned above, hazmat suit is the only one with full radiation protection with a single peace of gear, but provides no other protection and makes user very obvious to other players, easy to spot. Since radioactivity allows for special missions, this could be still a good choice for players to get a nice gear if they craft or buy a hazmat suit.
+As mentioned above, hazmat suit is the only one with full radiation protection with a single peace of gear, but provides no other protection and makes user very obvious to other players, easy to spot. Since radioactivity allows for special missions, this could be still a good choice for players to get a nice gear if they craft or buy a hazmat suit. Armour only protects from additive radiation not existing radiation affecting player, meds or other items are used to reduce that.
 
 ## Meds and food:
 * Nanite injection - instant effect since injection reaches bloodstream. Used to speed up decay radioactive deposits in players body at a cost extra temporary radioactivity level (random 20% - 50%). Rads level is then depleted over short amount of time. However, players with high levels of radiation risk of hitting critical levels during this temporary jump and could even die. 
@@ -47,6 +47,9 @@ respirators
 * Trader zones - probably full protection from radiation.
 * Rest in trader zones - sitting down (maybe on bench or near campfire) allows reducing radiation levels, but takes long time. Good for new players, not efficient for veterans.
 All above are consumables and should add to extra consistent money sink.
+
+## Radiation sickness:
+Radiation sickness is expressed in PP screen effects, extreme doses will damage or kill player. There is a function for PP effects already made.
 
 ## Radioactive sources (static or array set in object):
 * Background radiation - adds _bGroundRadiation per second
